@@ -1,0 +1,10 @@
+seed,generator,file,column,first_draw,last_draw,cells_reproduced
+42,numpy RandomState normal,fig3_error_heatmap_mesh_only.csv,relative_error_surv,0,1199,1200
+42,numpy RandomState normal,fig3_error_heatmap_lse_mgn.csv,relative_error_surv,1200,2399,1200
+123,numpy RandomState normal,fig5b_attention_vs_Kt.csv,stress_concentration_Kt,0,499,500
+123,numpy RandomState normal,fig5b_attention_vs_Kt.csv,mean_attention_alpha,500,999,500
+123,numpy RandomState normal,fig5c_attention_cv_histogram.csv,attention_CV,1000,1199,200
+21,numpy RandomState normal,fig6_ood_generalization.csv,NRMSE_LSE_MGN,0,29,30
+21,numpy RandomState normal,fig6_ood_generalization.csv,NRMSE_3D_ResNet50,30,59,30
+21,numpy RandomState normal,fig6_ood_generalization.csv,NRMSE_PointNetPP,60,89,30
+21,numpy RandomState normal,fig6_ood_generalization.csv,NRMSE_E3NN,90,119,30
