@@ -2,8 +2,8 @@
 
 **Summary**
 
-- All 3,720 numerical result values in five of the paper's S1 Data files are reproduced exactly by NumPy's legacy
-  `RandomState` normal generator with seeds 42, 123 and 21. Running the program in the Finding
+- All 3,720 numerical result values in five of the paper's S1 Data files are reproduced exactly by a program built on
+  NumPy's legacy `RandomState` normal generator with seeds 42, 123 and 21. Running the program in the Finding
   section rebuilds the five CSV files byte for byte. The files are the source data for Fig 3
   (two error maps), Fig 5b, Fig 5c and Fig 6.
 - The screen's original lead was Fig 5c: the 200 "attention stability" values are
